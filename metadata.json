@@ -1,0 +1,6 @@
+{
+  "name": "Rohlfing Concept | Agencia Creativa",
+  "description": "Agencia creativa especializada en producción audiovisual, diseño gráfico, branding, desarrollo web y estrategia digital.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
